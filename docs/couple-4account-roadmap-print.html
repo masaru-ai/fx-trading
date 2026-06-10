@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>夫婦4口座・最強契約ロードマップ</title>
+  <style>
+    @page { size: A4; margin: 16mm 14mm; }
+    body { font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-size: 10pt; line-height: 1.5; color: #111; margin: 0; padding: 14mm; }
+    h1 { font-size: 15pt; border-bottom: 2px solid #e60012; padding-bottom: 5px; margin: 0 0 8px; }
+    h2 { font-size: 11.5pt; margin: 14px 0 6px; color: #111827; border-left: 4px solid #e60012; padding-left: 7px; page-break-after: avoid; }
+    h3 { font-size: 10.5pt; margin: 10px 0 4px; page-break-after: avoid; }
+    table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 9pt; page-break-inside: avoid; }
+    th, td { border: 1px solid #bbb; padding: 4px 6px; text-align: left; vertical-align: top; }
+    th { background: #f3f4f6; font-weight: 600; }
+    .warn { background: #fef2f2; border: 1px solid #e60012; padding: 8px 10px; margin: 8px 0; font-size: 9pt; }
+    .ok { background: #f0fdf4; border: 1px solid #86efac; padding: 8px 10px; margin: 8px 0; font-size: 9pt; }
+    .note { font-size: 8.5pt; color: #444; }
+    pre { background: #f9fafb; padding: 8px; font-size: 8.5pt; border: 1px solid #ddd; white-space: pre-wrap; }
+    ul, ol { margin: 4px 0; padding-left: 1.3em; font-size: 9.5pt; }
+    li { margin: 2px 0; }
+    .page-break { page-break-before: always; }
+    .no-print { display: none; }
+    @media screen {
+      .no-print { display: block; margin-bottom: 12px; padding: 10px; background: #eff6ff; border: 1px solid #93c5fd; }
+      body { max-width: 210mm; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <p class="no-print"><strong>PDF（日本語）:</strong> ターミナルで <code>python3 fx-trading/scripts/generate_roadmap_pdf.py</code> を実行した <code>couple-4account-roadmap.pdf</code> を使う（Chrome自動生成は文字化けするため非推奨）。<br>手動ならこのHTMLをChromeで開き ⌘P → PDFとして保存。</p>
+
+  <h1>夫婦4口座・最強契約ロードマップ</h1>
+  <p class="note">外為ファイネスト × OANDA ／ MT5 EA（Kourin_FX_DayTrade_M15_v01）／ 更新: 2026-05-31（モッピー実条件反映）</p>
+
+  <h2>1. 4口座の役割（確定版）</h2>
+  <table>
+    <tr><th>#</th><th>名義</th><th>ブローカー</th><th>役割</th><th>自己アフィ</th></tr>
+    <tr><td>1</td><td>夫</td><td>外為ファイネスト MT5</td><td>EA本番第一</td><td>A8</td></tr>
+    <tr><td>2</td><td>妻</td><td>外為ファイネスト MT5</td><td>EA第二 or デモ</td><td>A8（別アカウント）</td></tr>
+    <tr><td>3</td><td>夫</td><td>OANDA スタンダード MT5</td><td>検証・20万ドル達成</td><td><strong>モッピーのみ</strong></td></tr>
+    <tr><td>4</td><td>妻</td><td>OANDA スタンダード MT5</td><td>約定比較</td><td><strong>公式CBのみ</strong></td></tr>
+  </table>
+  <p class="note">裁量MT5はEA不可。外為どっとコムは本プランに含めない。</p>
+
+  <h2>2. モッピー実条件（OANDA・夫のみ）</h2>
+  <div class="warn">
+    <strong>【獲得条件】</strong> 新規口座開設申込後、<strong>60日以内</strong>に累計で<strong>新規注文20万ドル以上</strong>の取引（OANDA初利用者）<br>
+    <strong>【世帯】</strong> 同一人物＆世帯に準ずる複数申込・1世帯からの複数申込 → <strong>対象外</strong><br>
+    <strong>【IP】</strong> 同一IPからの2回目以降の申込 → 対象外
+  </div>
+  <h3>その他の対象外（抜粋）</h3>
+  <ul>
+    <li>本キャンペーンページ以外からの申込／Cookie・JS無効</li>
+    <li>FX以外（商品CFD・株価指数CFDは含まない）／<strong>デモ取引</strong></li>
+    <li>除外ペア: <strong>ZAR/JPY・TRY/JPY・MXN/JPY</strong></li>
+    <li>開設後即時全額出金／<strong>OANDAへのポイント問い合わせ</strong>（モッピーのみ可）</li>
+  </ul>
+  <h3>口座開設手順（夫）</h3>
+  <ol>
+    <li>モッピー広告ページ → 右上「口座開設」→ メール → フォーム → 本人確認</li>
+    <li>本人確認URLは<strong>コピー</strong> → <strong>Safari/Chromeに貼り付け</strong>（Gmailアプリ内で開かない）</li>
+    <li>60日以内に新規注文累計20万ドル達成</li>
+    <li>広告主メール・郵便物は承認まで保管</li>
+  </ol>
+  <p class="note">問い合わせ: 否認は判定日から75日以内／判定中は利用日から75日以内（モッピーへ）</p>
+
+  <div class="ok">
+    <strong>妻のOANDA:</strong> モッピー経由しない。夫開設の<strong>1週間後</strong>に公式のみ。世帯・IPリスク回避。
+  </div>
+
+  <h2>3. 20万ドル達成試算（夫・USDJPY）</h2>
+  <p class="note">1新規注文 ≒ 1,000通貨（0.01ロット）≒ 約1,000ドル と仮定。実際は1回試算でOANDA履歴を確認すること。</p>
+  <table>
+    <tr><th>ロット</th><th>1注文目安</th><th>必要回数目安</th><th>備考</th></tr>
+    <tr><td>0.01</td><td>〜1,000 USD</td><td>〜200回</td><td>回数多・スプレッド総額増</td></tr>
+    <tr><td>0.1</td><td>〜10,000 USD</td><td>〜20回</td><td>証拠金5〜15万円目安</td></tr>
+    <tr><td>1.0</td><td>〜100,000 USD</td><td>〜2回</td><td>スリッページ注意</td></tr>
+  </table>
+  <p><strong>推奨:</strong> 0.01で1回約定→カウント確認→0.05〜0.1ロットで分割達成（除外ペア不可）</p>
+
+  <div class="page-break"></div>
+
+  <h2>4. 収支シミュレーション（4口座合計）</h2>
+  <table>
+    <tr><th>項目</th><th>金額</th></tr>
+    <tr><td>モッピー（夫OANDA）</td><td>+約 80,000円</td></tr>
+    <tr><td>A8×2（ファイネスト）</td><td>+約 40,000円</td></tr>
+    <tr><td>公式キャンペーン</td><td>+約 4,000円</td></tr>
+    <tr><td>取引コスト（20万ドル＋軽い取引）</td><td>▲ 3,000〜50,000円</td></tr>
+    <tr><td><strong>手取り目安</strong></td><td><strong>約 7万〜12万円</strong>（中央値 約9万円）</td></tr>
+  </table>
+  <p class="note">モッピー単体: 80,000円 − 達成コスト → 約3万〜7.7万円。コスト試算後に案件実施を判断。</p>
+
+  <h2>5. 8週間ロードマップ</h2>
+  <pre>Week0  準備 … モッピー条件保存 / 20万ドル試算 / A8・モッピー登録
+Week1  開設 … 夫Finest → 妻Finest → 夫OANDA(モッピー) → 妻OANDA(公式・1週後)
+Week2  成果 … ファイネスト1取引×2 / 夫OANDA ドル積み上げ
+Week3  EA   … 全口座デモ・バックテスト
+Week4  本番 … 夫Finest RiskPercent=0.5
+Week6  拡大 … 妻Finest or デモ / OANDA比較
+Week8+ 回収 … モッピー(1〜3ヶ月)・A8・公式CB</pre>
+
+  <h3>Phase 1 開設順（1日1口座）</h3>
+  <table>
+    <tr><th>順</th><th>名義</th><th>ブローカー</th><th>経路</th></tr>
+    <tr><td>1</td><td>夫</td><td>外為ファイネスト</td><td>A8＋公式CB</td></tr>
+    <tr><td>2</td><td>妻</td><td>外為ファイネスト</td><td>妻A8＋公式CB</td></tr>
+    <tr><td>3</td><td>夫</td><td>OANDA</td><td>モッピー（本人確認厳守）</td></tr>
+    <tr><td>4</td><td>妻</td><td>OANDA</td><td>公式直（モッピー不可）</td></tr>
+  </table>
+
+  <h2>6. 否認NG（必読）</h2>
+  <ul>
+    <li>妻がモッピー経由でOANDA申込／夫のリンクを妻端末で開く</li>
+    <li>同一IPで続けて夫婦OANDA申込</li>
+    <li>OANDAにポイント問い合わせ</li>
+    <li>本人確認URLをメールアプリ内で開く</li>
+    <li>ZAR/JPY・TRY/JPY・MXN/JPY、CFDのみ、デモのみ</li>
+    <li>開設直後の全額出金／裁量MT5選択</li>
+  </ul>
+
+  <h2>7. チェックリスト</h2>
+  <h3>夫・OANDA（モッピー）</h3>
+  <ul>
+    <li>□ モッピー広告ページから口座開設</li>
+    <li>□ 本人確認: URLコピー→ブラウザ貼り付け</li>
+    <li>□ スタンダード・東京・MT5</li>
+    <li>□ 60日・20万ドル進捗管理</li>
+    <li>□ 問い合わせはモッピーのみ</li>
+  </ul>
+  <h3>妻・OANDA</h3>
+  <ul>
+    <li>□ モッピー未使用</li>
+    <li>□ 夫の1週間後・公式から開設</li>
+  </ul>
+  <h3>ファイネスト（夫婦）</h3>
+  <ul>
+    <li>□ 各A8・公式CB・MT5・1回取引</li>
+  </ul>
+
+  <h2>8. 今日やること</h2>
+  <ol>
+    <li>夫: 0.01ロット1回でドル換算の数え方を確認し、20万ドル達成表を確定</li>
+    <li>夫: モッピー広告ページから口座開設（手順厳守）</li>
+    <li>妻: 夫OANDAの1週間後に公式のみで4口目開設</li>
+  </ol>
+
+  <p class="note" style="margin-top:20px;">fx-trading/docs/couple-4account-roadmap.md ／ EA: Kourin_FX_DayTrade_M15_v01.mq5</p>
+</body>
+</html>
