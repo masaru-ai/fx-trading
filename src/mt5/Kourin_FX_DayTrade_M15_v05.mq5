@@ -11,17 +11,17 @@ input int TradeEndHour = 18;
 
 input int ATRPeriod = 14;
 input double ATR_SL_Multiplier = 1.5;
-input double RR = 1.5;
+input double RR = 1.7;
 
 input int EMAFilterPeriod = 200;
 
 input int MaxSpreadPoints = 30;
 input double MinRangePips = 10.0;
-input double MaxRangePips = 80.0;
+input double MaxRangePips = 30.0;
 input bool OneTradePerDay = true;
 
 // ATRフィルター追加
-input int ATRAveragePeriod = 50;
+input int ATRAveragePeriod = 60;
 
 int atrHandle;
 int emaHandle;
