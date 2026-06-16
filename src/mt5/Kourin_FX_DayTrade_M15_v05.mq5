@@ -1,7 +1,7 @@
 ﻿#include <Trade/Trade.mqh>
 CTrade trade;
 
-input double RiskPercent = 0.5;
+input double RiskPercent = 0.25;
 input ulong MagicNumber = 2026060305;
 
 input int TokyoStartHour = 3;
@@ -10,18 +10,18 @@ input int TradeStartHour = 9;
 input int TradeEndHour = 18;
 
 input int ATRPeriod = 14;
-input double ATR_SL_Multiplier = 1.5;
-input double RR = 1.7;
+input double ATR_SL_Multiplier = 1.25;
+input double RR = 2.7;
 
 input int EMAFilterPeriod = 200;
 
 input int MaxSpreadPoints = 30;
 input double MinRangePips = 10.0;
-input double MaxRangePips = 30.0;
+input double MaxRangePips = 40.0;
 input bool OneTradePerDay = true;
 
 // ATRフィルター追加
-input int ATRAveragePeriod = 60;
+input int ATRAveragePeriod = 70;
 
 int atrHandle;
 int emaHandle;

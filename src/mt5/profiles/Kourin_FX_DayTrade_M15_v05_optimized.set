@@ -1,19 +1,17 @@
-; Kourin_FX_DayTrade_M15_v05 — 最適化ベスト Pass 115 (2021.01.01–2026.01.01)
-; 結果: 証拠金1000→1356.66 USD / 294トレード / DD 4.8% / PF 1.42
-; サーバー: GaitameFinest-Demo / レバ25 / 全ティック
+; Kourin_FX_DayTrade_M15_v05 — ユーザー設定 (2026.06.03 MT5 .set より)
 ;
-RiskPercent=0.5||0.5||0.050000||5.000000||N
+RiskPercent=0.25||0.25||0.050000||5.000000||N
 MagicNumber=2026060305||2026060305||1||20260603050||N
 TokyoStartHour=3||3||1||30||N
 TokyoEndHour=9||9||1||90||N
 TradeStartHour=9||9||1||90||N
 TradeEndHour=18||18||1||180||N
 ATRPeriod=14||14||1||140||N
-ATR_SL_Multiplier=1.5||1.5||0.150000||15.000000||N
-RR=1.7||1.7||0.1||1.7||N
+ATR_SL_Multiplier=1.25||1.25||0.150000||15.000000||N
+RR=2.7||2.7||0.1||2.7||N
 EMAFilterPeriod=200||200||1||2000||N
 MaxSpreadPoints=30||30||1||300||N
 MinRangePips=10||10.0||1||10||N
-MaxRangePips=30||30||1||30||N
+MaxRangePips=40||40||1||40||N
 OneTradePerDay=true||false||0||true||N
-ATRAveragePeriod=60||60||1||60||N
+ATRAveragePeriod=70||70||1||70||N
